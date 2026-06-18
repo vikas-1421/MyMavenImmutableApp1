@@ -21,7 +21,7 @@ pipeline {
 
         stage('Run') {
             steps {
-                sh 'java -jar target/MyMavenImmutableApp-1.0.jar'
+                sh 'java -jar target/MyMavenImmutableApp1-1.0-SNAPSHOT.jar'
             }
         }
     }
